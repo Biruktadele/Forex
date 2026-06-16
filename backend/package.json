@@ -1,0 +1,33 @@
+{
+  "name": "azra-lis-backend",
+  "version": "1.0.0",
+  "description": "AZRA Liquidity Intelligence System — Backend",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --watch src --ext ts --exec ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "*",
+    "concurrently": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "ioredis": "*",
+    "nodemon": "*",
+    "ts-node": "*",
+    "ws": "*"
+  },
+  "devDependencies": {
+    "@types/cors": "*",
+    "@types/express": "*",
+    "@types/node": "*",
+    "@types/ws": "*",
+    "typescript": "*"
+  }
+}
