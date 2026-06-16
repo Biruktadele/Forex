@@ -93,7 +93,9 @@ export default function BottomPanel({ activePair, onSelectPair, scannerData }: B
               <BoolCell value={row.ssl} />
               <BoolCell value={row.sweep} />
               <BoolCell value={row.bos} />
+              <td>
               <ScoreCell score={row.score} />
+              </td>
             </tr>
           ))}
         </tbody>
